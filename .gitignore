@@ -1,0 +1,10 @@
+# Credenciais e listas de senhas
+wordlists/senhas.txt
+wordlists/senhas-smb.txt
+
+# Script com credenciais de laboratório
+dvwa_bruteforce.py
+
+# Arquivos temporários
+__pycache__/
+*.pyc
